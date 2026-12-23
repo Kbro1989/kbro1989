@@ -374,4 +374,26 @@ Attribution validation (2026-12-23): independent re-clone/re-count of all 45 mat
 
 Known limits: anonymous clone only (private repos unmeasurable — none here); branches present in the clone only; merge commits carry no content stats; type labels are derived from subjects.
 
+
+---
+
+## 10. Account-level snapshot (2026-12-23)
+
+**REPORTED** (user-supplied GitHub account view; not queried from the API in this session).
+
+| Metric | Previous portfolio snapshot | Current profile |
+| --- | ---: | ---: |
+| Public repositories | 188 (Nov 18 README) | 209 |
+| Difference | — | +21 |
+| Stars | not recorded | 6 |
+
+Distinctions preserved:
+
+- 209 is an account-level repository count, not 209 original projects; it may include forks.
+- The 188-entry inventory remains a dated historical snapshot and is not overwritten.
+- Ownership classification (source vs fork) for the 21 additional repositories is not established.
+- `FORK_CONTRIBUTIONS.md` covers the 131 forks inside the 188 inventory only. Any of the 21 that are forks would need their own scan before joining that index.
+
+Open inputs needed to extend this: the identity of the 21 repositories, or an account-level export with visibility and fork flags.
+
 *Generated 2026-12-23 from local git objects and the working tree. No network access was used.*

@@ -1,6 +1,8 @@
 # Fork Contributions — Kbro1989
 
 **Scope.** All 131 `[F]` repositories in the `README.md` inventory (058–188).
+
+**Scope note (2026-12-23):** the GitHub account now reports 209 public repositories (+21 vs the 188-entry inventory). This artifact covers only the 131 forks inside that 188-entry inventory; the 21 additional repositories are out of scope until identified and classified.
 **Generated.** 2026-12-23, from local git clones of `Kbro1989/<repo>`.
 **Artifact status.** Generated; regenerable from git history. Attribution counts re-verified 2026-12-23. No committed data.
 
