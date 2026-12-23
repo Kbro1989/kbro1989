@@ -538,7 +538,7 @@ Repository inventory snapshot: November 18, 2026. Counts are a point-in-time inv
 
 | Metric | Count |
 | --- | --- |
-| Total repositories | 62 |
+| Total repositories | 188 |
 | Source repositories | 57 |
 | Forked repositories | 131 |
 | Principal technical areas | 14 |
@@ -668,13 +668,12 @@ The evidence matrix classifies all engineering records across four distinct epis
 | `to-do-list-kv-template` | Worker | `to-do-list-kv-template-123` |
 | `rs3-ai-bot-api` | Worker | `rs3-ai-bot-api` |
 
-
 </details>
 
 ## GRAPH FOOTER — COMPLETE INVENTORY OF 188 REPOSITORIES
 
 <details>
-<summary>📁 188 repositories — 62 source + 126 forks (expand)</summary>
+<summary>📁 188 repositories — 57 source + 131 forks (expand)</summary>
 
 ```
 ====================================================================================================
@@ -735,7 +734,7 @@ The evidence matrix classifies all engineering records across four distinct epis
 ├── 053 [S] 2026-creative-strategy-summit (Public · HTML)
 ├── 054 [S] Pog2-Pedagogy (Public)
 ├── 055 [S] Willow-AI-Coding-Playground. (Public)
-├── 056 [S] eldesrscape-modelviewer (Public)
+├── 056 [S] elderscape-modelviewer (Public)
 └── 057 [S] models (Private)
 
 [FORKED REPOSITORIES: 058–188]
@@ -871,7 +870,7 @@ The evidence matrix classifies all engineering records across four distinct epis
 ├── 187 [F] tensor2tensor <- RayeRen/tensor2tensor (Public · Python)
 └── 188 [F] training-exercise <- pick-of-gods/training-exercise (Public · JavaScript)
 
-SUMMARY: 62 Source [S] + 126 Forked [F] = 188 Total Repositories | View: Kbro1989 (https://github.com/Kbro1989?tab=repositories)
+SUMMARY: 57 Source [S] + 131 Forked [F] = 188 Total Repositories | View: Kbro1989 (https://github.com/Kbro1989?tab=repositories)
 
 ```
 </details>
