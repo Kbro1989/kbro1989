@@ -547,6 +547,8 @@ The repository inventory includes original projects, forks, experiments, integra
 
 This README highlights selected projects rather than attempting to describe every repository. The complete inventory is available through the [GitHub repositories page](https://github.com/Kbro1989?tab=repositories).
 
+**Fork contribution index:** [FORK_CONTRIBUTIONS.md](FORK_CONTRIBUTIONS.md) records verified Kbro-authored commits across the 131 forks — 32 with content changes, 13 merge-only, 86 with no authored commit.
+
 ---
 
 ## 📈 Technical Progression
@@ -622,7 +624,12 @@ The evidence matrix classifies all engineering records across four distinct epis
 - **Experimental Target:** Forward-looking research hypotheses and prototype target hardware profiles.
 
 ---
+
 ## 🚀 Deployed Apps → Repository Map
+
+<details>
+<summary>🚀 33 deployed apps → repositories (expand)</summary>
+
 
 | Deployed App | Type | Repository |
 |---|---|---|
@@ -661,9 +668,15 @@ The evidence matrix classifies all engineering records across four distinct epis
 | `to-do-list-kv-template` | Worker | `to-do-list-kv-template-123` |
 | `rs3-ai-bot-api` | Worker | `rs3-ai-bot-api` |
 
----
 
-## GRAPH FOOTER — COMPLETE INVENTORY OF 62 REPOSITORIES
+</details>
+
+## GRAPH FOOTER — COMPLETE INVENTORY OF 188 REPOSITORIES
+
+<details>
+<summary>📁 188 repositories — 62 source + 126 forks (expand)</summary>
+
+```
 ====================================================================================================
 
 [SOURCE REPOSITORIES: 001–057]
@@ -860,6 +873,5 @@ The evidence matrix classifies all engineering records across four distinct epis
 
 SUMMARY: 62 Source [S] + 126 Forked [F] = 188 Total Repositories | View: Kbro1989 (https://github.com/Kbro1989?tab=repositories)
 
-====================================================================================================
-
-
+```
+</details>
